@@ -1,11 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Himel Sarkar</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New York Times</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap');
+    body {
+      font-family: 'Libre Baskerville', serif;
+    }
+  </style>
 </head>
-<body>
-    <h1>Fuck You Himel</h1>
+
+<body class="bg-white text-black">
+
+<!-- ===== TOP BAR ===== -->
+<div class="border-b text-sm">
+  <div class="max-w-7xl mx-auto flex justify-between items-center py-2 px-4">
+    <span>Saturday, January 31, 2026</span>
+    <div class="space-x-3">
+      <button class="bg-blue-700 text-white px-3 py-1 text-xs rounded">SUBSCRIBE</button>
+      <button class="border px-3 py-1 text-xs rounded">LOG IN</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== LOGO ===== -->
+<div class="text-center py-6">
+  <h1 class="text-5xl font-bold tracking-wide">The New York Times</h1>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="border-t border-b">
+  <ul class="flex justify-center space-x-6 py-3 text-sm">
+    <li class="hover:underline cursor-pointer">U.S.</li>
+    <li class="hover:underline cursor-pointer">World</li>
+    <li class="hover:underline cursor-pointer">Business</li>
+    <li class="hover:underline cursor-pointer">Arts</li>
+    <li class="hover:underline cursor-pointer">Lifestyle</li>
+    <li class="hover:underline cursor-pointer">Opinion</li>
+    <li class="hover:underline cursor-pointer">Video</li>
+    <li class="hover:underline cursor-pointer">Games</li>
+  </ul>
+</nav>
+
+<!-- ===== MAIN CONTENT ===== -->
+<main class="max-w-7xl mx-auto grid grid-cols-12 gap-6 px-4 py-6">
+
+  <!-- LEFT COLUMN -->
+  <section class="col-span-12 md:col-span-3 space-y-6">
+    <article>
+      <h2 class="font-bold text-lg">Europe’s Leaders Try to Reduce Dependence on Trump</h2>
+      <p class="text-sm text-gray-700 mt-2">
+        European leaders debate weakening U.S. political reliance amid rising uncertainty.
+      </p>
+      <span class="text-xs text-gray-500">5 MIN READ</span>
+    </article>
+
+    <article>
+      <h2 class="font-bold text-lg">U.S. Allies Are Drawing Closer to China</h2>
+      <p class="text-sm text-gray-700 mt-2">
+        Beijing expands diplomatic influence while Washington reassesses strategy.
+      </p>
+      <span class="text-xs text-gray-500">5 MIN READ</span>
+    </article>
+  </section>
+
+  <!-- CENTER COLUMN -->
+  <section class="col-span-12 md:col-span-6">
+<h2 class="text-2xl font-bold mb-4">World Leaders Gather in Crisis Meeting</h2>
+    <img src="img/DSC04276.JPG"
+         alt="World leaders"
+         class="w-full h-96 object-cover mb-4">
+
+    <p class="text-xs text-gray-500 text-center">
+      European leaders meet to discuss geopolitical shifts
+    </p>
+  </section>
+
+  <!-- RIGHT COLUMN -->
+  <aside class="col-span-12 md:col-span-3 space-y-6">
+    <article>
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+           class="w-full h-40 object-cover mb-2">
+      <h3 class="font-bold">Backsliding on Your Resolutions?</h3>
+      <p class="text-sm text-gray-700">
+        Experts explain how to reset goals and regain motivation.
+      </p>
+      <span class="text-xs text-gray-500">4 MIN READ</span>
+    </article>
+
+    <article>
+      <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f"
+           class="w-full h-40 object-cover mb-2">
+      <h3 class="font-bold">10 New Movies Critics Are Talking About</h3>
+      <span class="text-xs text-gray-500">4 MIN READ</span>
+    </article>
+  </aside>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="border-t text-center py-6 text-sm text-gray-500">
+  © 2026 The New York Times — Educational Layout
+</footer>
+
 </body>
 </html>
